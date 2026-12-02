@@ -71,7 +71,7 @@ st.markdown("""
 /* ЛИСТ КНИГИ — БЕЛЫЙ */
 .block-container {
     max-width: 820px !important;
-    background-color: #ffffff !important;
+    background-color: #вввввв !important;
 
     padding-top: 2.5rem !important;
     padding-bottom: 4rem !important;
